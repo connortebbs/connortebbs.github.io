@@ -1,9 +1,9 @@
-PORTFOLIO V3 — APPROVED UPDATE
+PORTFOLIO V9 - CUMULATIVE APPROVED UPDATE
 
-Extract this ZIP into the root of your existing GitHub repository, merging folders and replacing matching files. Do not delete existing assets.
+Extract into the root of your existing GitHub repository. Merge the assets folder and replace matching files; do not delete existing files. Commit the changes.
 
-Updated pages: portfolio.html, robotic-arm.html, cuff-project.html, vertical-tcp.html. Includes shared stylesheet, 10 original presentation slide images, presentation PDF, MP4 demo, TCP charts and elbow assets.
+Includes all four updated HTML pages, shared CSS, all ten original presentation slide images, MP4 video, elbow assets and approved V9 TCP charts. Supersedes V3 through V7 corrections.
 
-Retain your existing site template assets, Cuff_Handwritten_Combined.png, assets/img/portfolio/robotic-arm/assembly.png, assets/img/portfolio/robotic-arm/motion.gif, and tcp-guide.html. The TCP fabrication guide project page is unchanged.
+Retain your existing site template assets, Cuff_Handwritten_Combined.png, assets/img/portfolio/robotic-arm/assembly.png, assets/img/portfolio/robotic-arm/motion.gif, and tcp-guide.html. The TCP fabrication guide page, Home and Resume remain unchanged.
 
-The TCP after-troubleshooting chart is a photo-derived visual reconstruction, not original sampled data.
+The after-troubleshooting chart is derived from a photograph of the MATLAB display with visually adjusted trace thickness; it is not a raw numerical export.
