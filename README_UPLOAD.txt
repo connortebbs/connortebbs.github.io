@@ -1,1 +1,1 @@
-Extract the archive. Upload robotic-arm.html and the assets directory to your existing repository root, preserving paths. Commit changes. Other project pages are not replaced.
+Upload cuff-project.html and the assets folder into the existing GitHub repository root. Keep the existing Cuff_Handwritten_Combined.png in the repository root: it was verified to exist there, and the page directly displays and links to it. No need to upload a duplicate. Other projects are unchanged.
