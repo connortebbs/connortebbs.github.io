@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Random Things | Connor Tebbs</title>
+<link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#101b20;color:#e9f0f3;font-family:Roboto,Arial,sans-serif} a{text-decoration:none;color:#1596d2}
+.review-nav{display:flex;justify-content:center;gap:28px;padding:16px 12px;flex-wrap:wrap;border-bottom:1px solid rgba(157,185,199,.24)}
+.review-nav a{color:#e9f0f3}.review-nav a[aria-current=page]{color:#1596d2}
+.random-wrap{max-width:1320px;margin:0 auto;padding:22px 24px 28px;line-height:1.55}
+.random-wrap h1{font:600 clamp(28px,3.4vw,42px)/1.18 Roboto,Arial,sans-serif;letter-spacing:-.025em;margin:10px 0 8px;color:#e9f0f3}
+.random-wrap .intro{margin:0 0 20px;color:#e9f0f3;font-size:1rem}
+.random-grid{display:flex;flex-direction:column;gap:10px}
+.gallery-row{display:grid;gap:10px;align-items:stretch}
+.top-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mid-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+.bottom-row{grid-template-columns:1.25fr 1.1fr .8fr}
+.gallery-tile{display:block;overflow:hidden;border-radius:5px;background:transparent}
+.gallery-tile img{display:block;width:100%;height:100%;object-fit:cover}
+.top-row .gallery-tile{aspect-ratio:1.48}
+.top-row .gallery-tile.drawing{background:#fff}
+.top-row .gallery-tile.drawing img{object-fit:contain;background:#fff}
+.mid-row .gallery-tile{aspect-ratio:3/4}
+.mid-row .gallery-tile.laser{aspect-ratio:330/603}
+.bottom-row .gallery-tile{aspect-ratio:4/3}
+.bottom-row .gallery-tile.bucket{aspect-ratio:3/4}
+.random-dialog{border:1px solid #34464e;background:#101b20;color:#e9f0f3;border-radius:8px;padding:10px;box-sizing:border-box;width:min(1200px,96vw);max-width:96vw;max-height:96dvh;margin:auto}.random-dialog::backdrop{background:#000d}
+.random-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}.random-toolbar button{border:1px solid #52646d;color:#e9f0f3;background:#142229;padding:7px 14px;border-radius:6px;font:inherit;cursor:pointer}.random-dialog img{display:block;width:100%;height:auto;max-height:82dvh;object-fit:contain;margin:auto}
+.random-footer{border-top:1px solid #34464e;text-align:center;font-size:.84rem;color:#b6c6cf;padding:16px}.random-footer a{color:#1596d2}
+@media(max-width:900px){.mid-row{grid-template-columns:repeat(2,minmax(0,1fr))}.bottom-row{grid-template-columns:1fr 1fr}.bottom-row .gallery-tile.bucket{grid-column:1/-1;aspect-ratio:4/3}.random-wrap{padding:16px 14px 22px}}
+@media(max-width:560px){.top-row,.mid-row,.bottom-row{grid-template-columns:1fr}.gallery-tile,.bottom-row .gallery-tile.bucket{aspect-ratio:4/3!important}}
+</style><style>
+/* Match the approved compact desktop preview, without unequal row heights. */
+@media(min-width:901px){
+  .top-row{aspect-ratio:1340/302;grid-template-columns:repeat(3,minmax(0,1fr));}
+  .mid-row{aspect-ratio:1340/443;grid-template-columns:repeat(4,minmax(0,1fr));}
+  .bottom-row{aspect-ratio:1340/290;grid-template-columns:minmax(0,1.25fr) minmax(0,1.1fr) minmax(0,.8fr);}
+  .random-grid .gallery-row .gallery-tile{aspect-ratio:auto;min-height:0;min-width:0;height:100%;}
+  .random-grid .gallery-row{grid-template-rows:minmax(0,1fr);}
+}
+@media(max-width:900px){.top-row{grid-template-columns:repeat(2,minmax(0,1fr))}.top-row .gallery-tile:last-child{grid-column:1/-1;width:calc(50% - 5px);justify-self:center}.mid-row .gallery-tile.laser{aspect-ratio:3/4}}
+@media(max-width:560px){.top-row{grid-template-columns:1fr}.top-row .gallery-tile:last-child{grid-column:auto;width:100%}.random-grid .gallery-tile.drawing{aspect-ratio:4/3!important}.random-grid .mid-row .gallery-tile{aspect-ratio:3/4!important}}
+</style></head>
+<body>
+<header><nav aria-label="Main navigation" class="review-nav"><a href="index.html">Home</a><a aria-current="page" href="portfolio.html">Portfolio</a><a href="resume.html">Resume</a></nav></header>
+<main><article class="random-wrap"><a href="portfolio.html">← Back to portfolio</a><h1>Random Things</h1><p class="intro">Let’s see if each picture is really worth a thousand words when there is no context…</p>
+<div class="random-grid">
+<div class="gallery-row top-row">
+<a class="gallery-tile" href="assets/img/portfolio/random-things/desk-build-photo.webp"><img alt="Desk build photo" src="assets/img/portfolio/random-things/desk-build-photo.webp"/></a>
+<a class="gallery-tile drawing" href="assets/img/portfolio/random-things/desk-drawing-page1.png"><img alt="Desk drawing first page" src="assets/img/portfolio/random-things/desk-drawing-page1.png"/></a>
+<a class="gallery-tile drawing" href="assets/img/portfolio/random-things/excavator-bucket-drawing.webp"><img alt="Excavator bucket drawing" src="assets/img/portfolio/random-things/excavator-bucket-drawing.webp"/></a>
+</div>
+<div class="gallery-row mid-row">
+<a class="gallery-tile" href="assets/img/portfolio/random-things/gear-rack-assembly.webp"><img alt="Gear and rack assembly" src="assets/img/portfolio/random-things/gear-rack-assembly.webp"/></a>
+<a class="gallery-tile" href="assets/img/portfolio/random-things/manufacturing-enclosure.webp"><img alt="Manufacturing enclosure" src="assets/img/portfolio/random-things/manufacturing-enclosure.webp"/></a>
+<a class="gallery-tile" href="assets/img/portfolio/random-things/fea-caliper.webp"><img alt="FEA and caliper photo" src="assets/img/portfolio/random-things/fea-caliper.webp"/></a>
+<a class="gallery-tile laser" href="assets/img/portfolio/random-things/laser-cutting.webp"><img alt="Laser cutting in progress" src="assets/img/portfolio/random-things/laser-cutting.webp"/></a>
+</div>
+<div class="gallery-row bottom-row">
+<a class="gallery-tile" href="assets/img/portfolio/random-things/conveyor-complete.webp"><img alt="Completed conveyor assembly" src="assets/img/portfolio/random-things/conveyor-complete.webp"/></a>
+<a class="gallery-tile" href="assets/img/portfolio/random-things/compression-test.webp"><img alt="Compression test setup" src="assets/img/portfolio/random-things/compression-test.webp"/></a>
+<a class="gallery-tile bucket" href="assets/img/portfolio/random-things/sheet-metal-bucket.webp"><img alt="Sheet metal bucket fabrication" src="assets/img/portfolio/random-things/sheet-metal-bucket.webp"/></a>
+</div>
+</div>
+</article></main>
+<footer class="random-footer">© Connor Tebbs · Designed with the <a href="https://bootstrapmade.com/">BootstrapMade</a> template</footer>
+<dialog aria-label="Enlarged gallery image" class="random-dialog"><div class="random-toolbar"><div><button aria-label="Previous image" id="prev" type="button">‹</button> <span aria-live="polite" id="count"></span> <button aria-label="Next image" id="next" type="button">›</button></div><button id="close" type="button">Close ×</button></div><img alt="" id="large"/></dialog>
+<script>(()=>{const tiles=[...document.querySelectorAll('.gallery-tile')],d=document.querySelector('.random-dialog'),im=document.getElementById('large'),count=document.getElementById('count');let i=0;function show(n){i=(n+tiles.length)%tiles.length;im.src=tiles[i].href;im.alt=tiles[i].querySelector('img').alt;count.textContent=(i+1)+' / '+tiles.length;}tiles.forEach((t,n)=>t.addEventListener('click',e=>{e.preventDefault();show(n);d.showModal()}));document.getElementById('prev').onclick=()=>show(i-1);document.getElementById('next').onclick=()=>show(i+1);document.getElementById('close').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();show(i-1)}if(e.key==='ArrowRight'){e.preventDefault();show(i+1)}});})();</script>
+</body></html>
