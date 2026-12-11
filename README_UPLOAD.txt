@@ -1,7 +1,9 @@
-PORTFOLIO UPDATE — Assistive Elbow V18 + Robotic Arm
+PORTFOLIO V3 — APPROVED UPDATE
 
-Extract this ZIP and merge its contents into the existing GitHub repository root. Replace cuff-project.html and robotic-arm.html. Merge the assets folder; do not delete existing assets or replace the entire repository.
+Extract this ZIP into the root of your existing GitHub repository, merging folders and replacing matching files. Do not delete existing assets.
 
-The elbow page retains its original Cuff_Handwritten_Combined.png reference at the repository root. That file was not in the supplied ZIP; keep your existing copy. The arm page retains assembly.png, motion.gif and presentation.pdf in assets/img/portfolio/robotic-arm/; keep those existing files. The new circuit-demo.mp4 and circuit-demo-poster.jpg replace the circuit photo on the page. No need to delete circuit.jpg.
+Updated pages: portfolio.html, robotic-arm.html, cuff-project.html, vertical-tcp.html. Includes shared stylesheet, 10 original presentation slide images, presentation PDF, MP4 demo, TCP charts and elbow assets.
 
-Video: H.264 MP4, 720 x 1280, full 14-second demo, muted, looping, inline controls, no original location/device metadata.
+Retain your existing site template assets, Cuff_Handwritten_Combined.png, assets/img/portfolio/robotic-arm/assembly.png, assets/img/portfolio/robotic-arm/motion.gif, and tcp-guide.html. The TCP fabrication guide project page is unchanged.
+
+The TCP after-troubleshooting chart is a photo-derived visual reconstruction, not original sampled data.
