@@ -21,3 +21,7 @@ dialog .portfolio-modal-head button{margin:0}
 dialog .portfolio-modal-head button:hover,dialog .dialog-head button:hover,dialog .media-dialog-head button:hover,dialog .random-toolbar button:hover,dialog .slide-modal-bar button:hover,dialog .zoom-toolbar button:hover{background:#243c49;border-color:#1596d2}
 body:has(dialog[open]){overflow:hidden}
 @media(max-width:700px){main .portfolio-image-expand,main .zoom-btn .image-expand,main .zoomable .expand{width:32px!important;height:32px!important;top:7px!important;right:7px!important;padding:6px!important}main .project-bottom-nav{gap:7px;margin-top:18px;padding-top:14px;font-size:12px}main .project-bottom-nav a{padding:8px 5px;gap:4px;min-height:42px}main .project-bottom-nav svg{width:13px;height:13px}}
+
+/* Match video expand controls to image overlays. */
+main button.expand-media:not(.image-expand){position:absolute!important;top:8px!important;right:8px!important;bottom:auto!important;left:auto!important;z-index:6;width:36px!important;height:36px!important;padding:7px!important;display:grid!important;place-items:center;border:1px solid #647681!important;border-radius:5px;background:#17262ee6;color:#e9f0f3}
+main button.expand-media svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
